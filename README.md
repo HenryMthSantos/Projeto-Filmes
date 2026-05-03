@@ -19,21 +19,6 @@ O projeto demonstra habilidades em manipulação de banco de dados, criação de
 
 ---
 
-## 📂 Estrutura do Projeto
-
-```bash
-Projeto_Filmes_SQL/
-│
-├── database/
-│   └── sql_codigos_filmes.sql
-│
-├── README.md
-├── requirements.txt
-├── .gitignore
-└── imagens/
-```
-
----
 
 ## 🔎 Etapas da Análise
 
